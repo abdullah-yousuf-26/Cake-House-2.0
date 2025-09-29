@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cake House</title>
+
+   <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <link rel="stylesheet" href="style.css">
+  <!-- FontAwesome for icons -->
+  <script src="https://kit.fontawesome.com/4b080c91f4.js" crossorigin="anonymous"></script>
+</head>
+<body style="background-color: rgb(255, 255, 255);">
+
+  <!-- Header -->
+  <div class="header">
+    <div class="logo">Cake House</div>
+
+    <!-- Search -->
+    <div class="search-box">
+      <input type="text" placeholder="Search products...">
+      <i class="fas fa-search"></i>
+    </div>
+
+    <!-- Right Section -->
+    <div class="right-section">
+      <!-- User Account -->
+      <div class="user-box">
+        <i class="fas fa-user"></i>
+        <div class="user-text">
+          
+          <a href="#">Sign In / Register</a>
+        </div>
+      </div>
+
+      <!-- Wishlist -->
+      <div class="icon-item">
+        <i class="fas fa-heart"></i>
+        <span class="badge">1</span>
+      </div>
+
+      <!-- Cart -->
+      <div class="icon-item">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="badge">1</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <div class="nav-bar">
+    <div class="all-categories">All Categories</div>
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">Cakes</a>
+      <a href="#">Visit Us</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </div>
+    <div class="phone">
+      <i class="fas fa-phone-alt"></i> +880 17 4207864
+    </div>
+  </div>
+
+  <!-- Banner Section -->
+  <section class="banner">
+    <img src="Images\Shop Image.jpg" alt="Cake Banner">
+    <div class="banner-text">
+      <h1>Delicious Cakes for Every Occasion</h1>
+      <p>Freshly baked with love, delivered to your door</p>
+      <a href="#" class="btn">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- Categories Section -->
+  <section class="categories">
+    <h2>Categories</h2>
+    <div class="category-slider">
+      <div class="category-track">
+        <div class="cat-item">
+          <img src="Images/Cake Image.jpg" alt="Cakes">
+          <p>Cakes</p>
+        </div>
+        <div class="cat-item">
+          <img src="Images/2ChocolateChipCookies.jpg" alt="Cookies">
+          <p>Cookies</p>
+        </div>
+        <div class="cat-item">
+          <img src="Images/Pastry.jpg" alt="Dessert">
+          <p>Dessert</p>
+        </div>
+        <div class="cat-item">
+          <img src="Images/croissants-tray.jpg" alt="Savory">
+          <p>Savory</p>
+        </div>
+        <div class="cat-item">
+          <img src="Images/Sesame_seed_hamburger_buns.jpg" alt="Bread & Bun">
+          <p>Bread & Bun</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hot Offers -->
+  <section class="hot-offers">
+    <h2>Hot Offers</h2>
+    <div class="offers-grid">
+      <div class="offer-box">
+        <img src="Images\Offer-1.png" alt="Gift Box 1">
+      </div>
+      <div class="offer-box">
+        <img src="Images\offer-2.png" alt="Gift Box 2">
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Products -->
+  <section class="products">
+   
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-col">
+        <h4>Information</h4>
+        <p>About us</p>
+        <p>Contact</p>
+        <p>Visit Us</p>
+        <p>Return Policy</p>
+        <p>Product Menu</p>
+      </div>
+      <div class="footer-col">
+        <h4>My Account</h4>
+        <p>My Account</p>
+        <p>Shopping cart</p>
+        <p>Check out</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <p>Cakes</p>
+        <p>Cookies</p>
+        <p>Bread & Bun</p>
+        <p>Savory</p>
+        <p>Dessert</p>
+      </div>
+      <div class="footer-col">
+        <h4>Accept Payment</h4>
+        <img src="Images/visa card logo.png" alt="Visa">
+        <img src="Images/Bkash logo.png" alt="bKash">
+        <img src="Images/Nagad Logo.png" alt="Nagad">
+        <h4>Online Partner</h4>
+        <img src="Images/Foodpanda LOGO.png" alt="Foodpanda">
+        <img src="Images/Pathao Food Logo.jpg" alt="Pathao Food">
+      </div>
+      <div class="footer-col logo-col">
+        <h2>Cake House</h2>
+        <p>info@cakehouse.com</p>
+        <div class="socials">
+          <i class="fab fa-facebook"></i>
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-twitter"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  const categoryTrack = document.querySelector('.category-track');
+  const items = document.querySelectorAll('.cat-item');
+
+  items.forEach(item => {
+    item.addEventListener('mouseenter', () => {
+      categoryTrack.classList.add('paused'); // stop sliding
+    });
+    item.addEventListener('mouseleave', () => {
+      categoryTrack.classList.remove('paused'); // resume sliding
+    });
+  });
+</script>
+
+</body>
+</html>
